@@ -1,0 +1,300 @@
+=== ANC (Chăm sóc tiền sản - Thai kỳ) ===
+
+--- MỤC Y TẾ 1: TIỀN SẢN KHOA & TIỀN SỬ LÂM SÀNG ---
+
+Tình trạng thai
+A-1: Hiện tại bạn có đang mang đa thai không? _______Không  _______Có  □ Không biết
+A-2: Ngày dự sinh (EDD) ước tính? (dd/mm/yyyy) ____________  □ Không biết
+A-3: Kể từ khi mang thai, bạn có tiếp tục quan hệ tình dục không? _______Không ________Có
+
+Đánh giá sức khỏe tình dục
+Q16: Kể từ khi mang thai, bạn có hài lòng với đời sống tình dục của mình không? _______Không ________Có
+Q17: Kể từ khi mang thai, các vấn đề về đời sống tình dục là (chọn tất cả các đáp án phù hợp):
+1) Ít hoặc không có ham muốn tình dục ______
+2) Giảm cảm giác bộ phận sinh dục _______
+3) Giảm bôi trơn (khô) ______
+4) Khó đạt cực khoái ______
+5) Đau khi giao hợp (dyspareunia) _______
+6) Khác (ghi rõ): _______________
+Q18: Nếu chọn nhiều mục ở Q17, hãy hỏi "Vấn đề nào gây phiền nhiều nhất?" và ghi lại.
+
+Đánh giá sử dụng chất kích thích
+Q19: Trong thai kỳ này, bạn có sử dụng các chất sau: thuốc lá, rượu, cần sa, hít các chất không dùng cho y tế? _______Không _______Có
+
+Q20: Trong thai kỳ này, bạn có sử dụng các chất: an thần, thuốc ngủ, chất ảo giác, opioid, tiêm chích, v.v. cho mục đích không y tế? _______Không (& Không ở Q19, chuyển tới Q25)  _______Có
+
+Nếu trả lời "Có" cho Q19 hoặc Q20, hỏi tiếp:
+Q21: Trong thai kỳ, bạn có thất bại trong việc làm những gì thường được mong đợi do việc sử dụng các chất đó không? _______Không _______Có
+Q22: Việc sử dụng các chất đó có dẫn đến vấn đề về sức khỏe, xã hội, pháp lý hoặc tài chính không? _______Không _______Có
+Q23: Có ai (bạn bè/ người thân) tỏ ra lo lắng về việc bạn sử dụng chất không? _______Không _______Có
+Q24: Bạn có từng cố gắng giảm sử dụng nhưng thất bại không? _______Không _______Có
+
+---
+
+--- MỤC Y TẾ 2: TRIỆU CHỨNG & ĐÁNH GIÁ CHỨC NĂNG ---
+
+Đánh giá chức năng (WHODAS)
+Trong 30 ngày qua, bạn gặp khó khăn mức nào trong:
+Q30: Đứng lâu ~30 phút? 1 2 3 4 5 (Không/ Nhẹ/ Trung bình/ Nặng/ Rất nặng)
+Q31: Chăm sóc việc nhà? 1 2 3 4 5
+Q32: Học việc mới (ví dụ đường đi tới nơi mới)? 1 2 3 4 5
+Q33: Tham gia hoạt động cộng đồng? 1 2 3 4 5
+Q34: Bị ảnh hưởng tình cảm bởi vấn đề sức khỏe? 1 2 3 4 5
+Q35: Tập trung 10 phút? 1 2 3 4 5
+Q36: Đi bộ quãng đường dài ~1 km? 1 2 3 4 5
+Q37: Tắm/ rửa toàn thân? 1 2 3 4 5
+Q38: Mặc quần áo? 1 2 3 4 5
+Q39: Giao tiếp với người lạ? 1 2 3 4 5
+Q40: Duy trì tình bạn? 1 2 3 4 5
+Q41: Công việc/học tập hàng ngày? 1 2 3 4 5
+Q42: Trong 30 ngày qua, tổng số ngày xuất hiện những khó khăn này? Ghi số ngày__
+Q43: Trong 30 ngày qua, có bao nhiêu ngày bạn hoàn toàn không thể thực hiện hoạt động thường ngày? Ghi số ngày__
+Q44: Trong 30 ngày qua, (không kể ngày hoàn toàn không làm được) có bao nhiêu ngày bạn giảm bớt hoạt động? Ghi số ngày__
+Q45: Đánh giá tổng thể sức khỏe trong 30 ngày qua? 1-Rất tốt, 2-Tốt, 3-Trung bình, 4-Kém, 5-Rất kém
+
+Triệu chứng chung (2 tuần gần đây)
+□ Ớn lạnh □ Buồn nôn □ Sốt
+□ Đau đầu □ Chóng mặt
+□ Cứng cổ □ Co cơ □ Run
+□ Đổ mồ hôi nhiều / đêm ra mồ hôi
+□ Đau ngực □ Giảm dung nạp vận động □ Tim đập nhanh (rối loạn nhịp)
+□ Nhìn mờ / chớp sáng / thấy đốm
+□ Chảy máu nướu / viêm nướu □ Ho □ Khó thở
+□ Thở nhanh hơn bình thường
+□ Nôn □ Nôn ra máu □ Đau bụng/ khó chịu
+□ Thay đổi khẩu vị/ ăn uống
+□ Đau khi tiểu (dysuria) □ Tiểu bất thường □ Thay đổi đại tiện
+□ Áp lực/đau hậu môn
+□ Phát ban da/ tổn thương da □ Ngứa
+□ Đau/viêm vú □ Cục u vú/ sưng
+□ Đau khớp □ Đau/đau ở bắp chân □ Sưng đột ngột ở chân
+□ Đau lưng
+□ Chảy máu âm đạo (sau giao hợp) □ Đau khi giao hợp □ Đau vùng chậu
+□ Tiết dịch âm đạo bất thường (màu/mùi) □ Ra ít/ra khí hư nhẹ
+
+Các triệu chứng khác (từng xuất hiện trong 2 tuần gần đây)
+□ Tiểu ra máu □ Trĩ
+□ Mù về đêm □ Mất răng
+□ Sụt cân không chủ ý □ Tay sưng
+□ Tăng cân quá mức (>1kg/tuần) □ Co giật/ động kinh
+□ Đột quỵ
+
+Tình trạng y tế hiện tại
+Kể từ khi mang thai, bạn có được thông báo mắc bệnh nào không? _______Không (Bỏ qua phần tâm thần)  _______Có
+Nếu có, ghi rõ: ___________________________________________________________________________
+
+Bạn có vấn đề y tế khác muốn báo cáo không? _______Không  _______Có
+Nếu có, ghi rõ: __________________________________________________________________________
+
+---
+
+--- MỤC Y TẾ 3: ĐÁNH GIÁ SỨC KHỎE TÂM THẦN ---
+
+Đánh giá lo âu (GAD-7) - 2 tuần gần đây
+Trong 2 tuần qua, bạn bị làm phiền bởi các vấn đề sau với tần suất nào?
+0-Không bao giờ, 1-Một vài ngày, 2-Hơn nửa số ngày, 3-Gần như mỗi ngày
+
+Q111: Cảm thấy lo lắng, bồn chồn 0 1 2 3
+Q112: Không thể ngừng/kiểm soát việc lo lắng 0 1 2 3
+Q113: Lo lắng quá mức về nhiều việc 0 1 2 3
+Q114: Khó thư giãn 0 1 2 3
+Q115: Quá bồn chồn, khó ngồi yên 0 1 2 3
+Q116: Dễ cáu 0 1 2 3
+Q117: Cảm thấy sợ điều gì đó tồi tệ có thể xảy ra 0 1 2 3
+
+Đánh giá trầm cảm (PHQ-9) - 2 tuần gần đây
+Q118: Thiếu hứng thú/ niềm vui trong hoạt động 0 1 2 3
+Q119: Cảm thấy buồn, chán nản hoặc tuyệt vọng 0 1 2 3
+
+Nếu Q118 hoặc Q119 > 0 thì hỏi tiếp:
+Q120: Khó ngủ/ ngủ quá nhiều 0 1 2 3
+Q121: Cảm thấy mệt/ thiếu năng lượng 0 1 2 3
+Q122: Chán ăn/ ăn quá nhiều 0 1 2 3
+Q123: Cảm thấy tệ về bản thân/ thất bại 0 1 2 3
+Q124: Khó tập trung (đọc báo/ xem TV) 0 1 2 3
+Q125: Chuyển động/ nói chậm hoặc quá bồn chồn 0 1 2 3
+Q126: Nghĩ rằng sẽ chết hoặc làm hại bản thân 0 1 2 3
+
+Chấm điểm: Nếu tổng Q111-Q117 ≥10 HOẶC tổng Q118-Q126 ≥10 HOẶC trả lời tích cực Q126 → chuyển khám / hỗ trợ sức khỏe tâm thần
+
+---
+
+--- MỤC Y TẾ 4: DẤU HIỆU & KHÁM THỂ CHẤT ---
+
+Dấu hiệu sinh tồn cơ bản
+Q127: Cân nặng hôm nay: ______ kg
+Q128: Chiều cao: ______ cm
+Q129: Nhiệt độ cơ thể: ______ °C
+Q129a: Nhiệt đo ở đâu? □ miệng □ nách □ khác (ghi rõ):__________
+Q130: Nhịp tim: ____/phút
+Q131: Nhịp thở: ____/phút
+Q132: Huyết áp tâm thu nghỉ ngơi: ______ mmHg
+Q133: Huyết áp tâm trương nghỉ ngơi: ______ mmHg
+
+Bệnh lý mạn tính tiền sử
+Q134: Có tiền sử bệnh lý nào không? _______Không  _______Có
+Nếu có, ghi rõ:
+□ Tiểu đường □ Tiểu đường thai kỳ
+□ Tăng huyết áp □ Tăng huyết áp thai kỳ
+□ Bệnh lây qua đường tình dục (STI)
+□ Khác (ghi rõ): _________________________________________________________
+
+Thuốc đang dùng
+Q134b: Hiện tại đang dùng thuốc không? _______Không  _______Có
+Nếu có, ghi rõ:
+□ Kháng sinh □ Thuốc huyết áp
+□ Kháng nấm (không âm đạo) □ ARV
+□ Kháng nấm (âm đạo) □ Khác (ghi rõ): __________________________________________________________
+
+Đánh giá da & cơ thể
+Q143: Khi có, đánh dấu sơ đồ cơ thể ký hiệu:
+- R: phát ban, L: tổn thương, B: bầm tím, SH: tự gây hại, DV: bạo lực gia đình
+(Take photo after marking)
+
+Đánh giá phù
+Q154: Có xuất hiện (chọn tất cả áp dụng):
+□ Phù mắt cá ấn lõm □ Phù lưng dưới ấn lõm
+□ Phù tay/chân □ Sưng chân
+□ Đau bắp chân □ Không
+□ Khác (ghi rõ): __________________________
+
+Khám sản khoa (bắt buộc)
+A-2: Đo đáy tử cung (symphysis-fundal height) _______ cm
+A-3: Nhịp tim thai _____/phút
+A-4: Ngôi thai? □ Ngôi chỏm □ Ngôi mông □ Ngôi ngang □ Nhiều thai
+
+Khám vú (nếu có triệu chứng báo cáo)
+Q155: Nứt núm vú? _______Không  _______Có
+Q156: Vú căng sữa? _______Không _______Có (do cho con bú) _______Có (lý do khác)
+Q157: Đau khu trú vú? _______Không  _______Có
+Q158: Áp xe vú? _______Không  _______Có
+Q159: U cục vú? _______Không  _______Có
+
+Khám bụng (nếu có triệu chứng)
+Q160: Đau bụng? _______Không  _______Có
+Q161: U bụng sờ thấy? _______Không  _______Có
+Q162: Có sẹo mổ lấy thai? _______Không  _______Có
+
+Khám vùng chậu (nếu nghi nhiễm hoặc triệu chứng)
+Q164: Có dấu hiệu FGM (cắt/gây hại bộ phận sinh dục) loại nào? (chọn 1)
+□ Không
+□ Loại 1: một phần/tổng removal của âm vật và/hoặc bao qui đầu
+□ Loại 2: removal âm vật + môi bé (có/không kèm môi lớn)
+□ Loại 3: thu hẹp cửa mình, có/không kèm cắt bỏ âm vật (infibulation)
+□ Loại 4: các thủ thuật gây hại khác (châm, kéo, xọc, cắt, đốt)
+
+Âm hộ, âm đạo & tầng sinh môn
+Q165: Có triệu chứng ở âm hộ? (chọn tất cả)
+□ Rò tiểu □ Trầy xước
+□ Sưng môi □ Không
+□ Khác (ghi rõ): _________________
+
+Q166: Có triệu chứng ở âm đạo? (chọn tất cả)
+□ Tổn thương □ Khiếm khuyết □ Khác (ghi rõ) □ Không
+
+Q167: Có triệu chứng ở tầng sinh môn? (chọn tất cả)
+□ Trầy xước □ Rách □ Sưng □ Vết mổ/khâu bị nhiễm
+□ Khác (ghi rõ) □ Không
+
+A-5: Có dấu hiệu vỡ ối non (premature membrane rupture)? _______Không  _______Có
+
+Q168: Có tiết dịch âm đạo bất thường? _______Không (Chuyển Q172) _______Có
+Q169: Nếu có, mô tả màu: _____________________________________________________________________
+
+---
+
+--- MỤC Y TẾ 5: XÉT NGHIỆM & CẬN LÂM SÀNG ---
+
+Xét nghiệm cơ bản
+Q172: Hemoglobin (hemocue)
+_______ Không  _______Có  _______Có nhưng kết quả chưa có
+Nếu có, ghi kết quả: ______ Hb (g/dL)
+
+A-8: Giang mai (VDRL)
+_______ Không  _______Có  _______Có nhưng kết quả chưa có
+Nếu có, chọn kết quả: ____ Dương tính _____ Âm tính _____ Không biết
+
+Q173: Urine protein (dipstick)
+_______Không  _______Có
+Nếu có, ghi kết quả: ________ +  ________ ++  ________ +++  _______ None
+
+Q173b: Urine nitrite (dipstick)
+_______Không  _______Có
+Nếu có, ghi: ________ +  ________ ++  ________ +++  _______ None
+
+Q174: Urine leucocytes (dipstick)
+_______Không  _______Có
+Nếu có, ghi: ________ +  ________ ++  ________ +++  _______ None
+
+A-9: Siêu âm sản (nếu có)
+_______Không  _______Có
+Nếu có, ghi kết quả: _________________________________
+
+Q175: Công thức máu / RBC
+_______Không  _______Có
+Nếu có, ghi kết quả: ________ +  ________ ++  ________ +++  _______ None
+
+Q176: Sàng lọc tiểu đường thai kỳ
+_______Không  _______Có
+Nếu có, ghi loại test:
+________ O'Sullivan (50g glucose)
+________ OGTT 75g
+Ghi kết quả: ________ mMol/L
+
+Q177: Đường niệu
+_______ Không  _______Có  _______ Có nhưng kết quả chưa có
+Nếu có, ghi: ________ +  ________ ++  ________ +++  _______ None
+
+Q175b: HIV
+_______ Không  _______Có  _______ Có nhưng kết quả chưa có
+Nếu có, chọn kết quả: ____ Âm tính _____ Dương tính _____ Không rõ
+
+Q176: Sốt rét (RDT hoặc tiêu bản)
+_______ Không  _______Có  _______ Có nhưng kết quả chưa có
+Nếu có, chọn: ____ Âm tính _____ Dương tính _____ Không rõ
+
+Q177: Men gan (liver function)
+_______Không  _______Có
+Nếu có, ghi: ________ Tăng ________ Bình thường _____ Không rõ
+
+Xét nghiệm chọn lọc
+Q178: Máy đo đường huyết (Glucometer)
+_______ Không  _______Có  _______ Có nhưng kết quả chưa có
+Nếu có, ghi kết quả: _________ mMol/L
+
+Q179: Bệnh hồng cầu hình liềm (sickle cell disease)
+_______ Không  _______Có  _______ Có nhưng kết quả chưa có
+Nếu có, ghi: _________ Bệnh có  _________ Bệnh không
+
+Q180: Mang gen bệnh hồng cầu hình liềm (trait)
+_______ Không  _______Có  _______ Có nhưng kết quả chưa có
+Nếu có, ghi: _________ Có trait  _________ Không
+
+---
+
+--- MỤC Y TẾ 6: CHẨN ĐOÁN & ĐIỀU TRỊ ---
+
+Thuốc kê/giới thiệu
+Q183: Bạn hoặc nhân viên y tế có kê/giới thiệu mua thuốc hôm nay không?
+_______Không  _______Có
+
+Q184: Nếu có, ghi rõ thuốc: ________________________________________________________________
+
+Chẩn đoán y tế
+Q191: Bạn hoặc nhân viên y tế có chẩn đoán điều kiện/bệnh lý nào hôm nay không?
+_______Không  _______Có
+
+Q192: Nếu có, ghi rõ bệnh/điều kiện: __________________________________________________________________
+
+Ghi chú lâm sàng
+Q193: Bạn hoặc nhân viên y tế có ghi chú/bình luận nào khác không?
+_______Không  _______Có
+
+Q194: Nếu có, ghi: _________________________________________________________________________________
+
+---
+
+KẾT THÚC BẢN CÂU HỎI Y TẾ (ANC & PPC - Chỉ phần lâm sàng)
+Tất cả câu hỏi nhân khẩu, lịch sử cá nhân và hành chính không chuyên môn đã được loại bỏ.
+Tiêu điểm: Triệu chứng y tế, khám thể chất, đánh giá sức khỏe tâm thần và xét nghiệm cận lâm sàng.
+

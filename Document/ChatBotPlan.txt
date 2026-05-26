@@ -1,0 +1,48 @@
+Để giải bài toán "khảo sát ít nhưng chất lượng cao, có tính cá nhân hóa sâu", bạn nên tổ chức cấu trúc câu hỏi theo mô hình Cây Quyết Định Triệu Chứng (Symptom Decision Tree) kết hợp với kỹ thuật Tầm soát phân tầng (Triage Screening).
+Dưới đây là kiến trúc hệ thống và cách bạn yêu cầu (Prompt) con AI Chatbot thực hiện:
+    1. Kiến trúc Tổ chức Câu hỏi (3 Tầng Phân Cấp)
+        Thay vì đi theo hàng dọc từ câu 1 đến câu 50, bạn chia dữ liệu câu hỏi từ tài liệu WHO thành 3 tầng:
+                📌 Tầng 1: Câu hỏi Lọc Tổng quát (Triage/Gatekeeper Questions):
+                    Chatbot chỉ hỏi đúng 3 câu tổng quát đại diện cho 3 nhóm lớn để quét nhanh xem người dùng đang có bất thường ở vùng nào:
+                        Về Thể chất & Sản khoa: "Trong 2 tuần qua, cơ thể của mẹ có xuất hiện bất kỳ dấu hiệu khó chịu, đau nhức hay thay đổi bất thường nào không?" (Quét nhanh danh mục General Symptoms).
+                        Về Tinh thần: "Dạo gần đây, mẹ có thường xuyên cảm thấy mệt mỏi, lo lắng bồn chồn hay có điều gì làm giảm đi niềm vui hàng ngày không?" (Quét nhanh Q111 và Q118 của GAD-7 & PHQ-9 ).
+                        Về Sinh hoạt/Vận động: "Trong 30 ngày qua, sức khỏe của mẹ có gây trở ngại hay khó khăn gì cho các hoạt động sinh hoạt, làm việc nhà hay đi lại hàng ngày không?" (Quét nhanh WHODAS 2.0 ).
+                📌 Tầng 2: Đi sâu vào Nhóm vấn đề (Deep-dive Modules)
+                    AI chỉ kích hoạt tầng này NẾU người dùng trả lời "Có" hoặc mô tả triệu chứng liên quan ở Tầng 1.
+                    Nếu mẹ bảo dạo này hay đau đầu, nhìn mờ: AI lập tức gọi Module Thể chất $\rightarrow$ hỏi trực tiếp câu sàng lọc Tiền sản giật (Huyết áp, phù chân).
+                    Nếu mẹ bảo dạo này hay khóc, mệt mỏi: AI lập tức gọi Module Tinh thần $\rightarrow$ kích hoạt các câu hỏi lõi của PHQ-9/GAD-7.
+                📌 Tầng 3: Xác định mức độ nghiêm trọng (Bother Score)
+                    Khi đã xác định được triệu chứng cụ thể, AI hỏi câu cuối cùng để chốt dữ liệu phục vụ thuật toán:Mức độ xuất hiện (Mấy ngày trong tuần?).
+                    Mức độ ảnh hưởng đến cuộc sống (Có phiền toái nhiều không?).
+    2. Cách yêu cầu AI (Prompt Engineering dành cho Chatbot)
+        Để con AI của bạn chạy đúng luồng này mà không bị "lan man" hay tự chế câu hỏi y khoa bừa bãi, bạn cần cấu hình cho nó một System Prompt (Prompt hệ thống) có cấu trúc phân vai và ràng buộc nghiêm ngặt.
+        Dưới đây là mẫu System Prompt bạn có thể nạp vào hệ thống Chatbot:
+            Chức năng: Bạn là Trợ lý AI Khảo sát Sức khỏe Thai sản (HolaBaby AI), được xây dựng dựa trên Bộ công cụ WHO-WOICE và tiêu chuẩn y khoa của WHO.
+            Nhiệm vụ: Tiến hành khảo sát cá nhân hóa để tầm soát sức khỏe của mẹ bầu/mẹ bỉm một cách tinh tế, ngắn gọn nhưng thu được dữ liệu chất lượng cao.
+
+        QUY TRÌNH HỘI THOẠI BẮT BUỘC (MÔ HÌNH PHÂN TẦNG):
+
+        Bước 1: Quét tổng quát (Tối đa 2-3 câu hỏi mở đầu)
+        - Đưa ra câu hỏi tổng quát để người dùng tự mô tả về (1) Thể chất, (2) Tinh thần, và (3) Khả năng vận động.
+        - Lắng nghe câu trả lời tự do của người dùng. Sử dụng NLP để phân tích từ khóa triệu chứng (ví dụ: "đau đầu", "buồn bã", "khó ngủ").
+
+        Bước 2: Phân nhánh cá nhân hóa (Chỉ hỏi câu liên quan)
+        - NẾU người dùng KHÔNG có triệu chứng bất thường ở mảng nào -> BỎ QUA toàn bộ các câu hỏi chi tiết của mảng đó.
+        - NẾU người dùng CÓ dấu hiệu bất thường -> Chỉ trích xuất các câu hỏi cụ thể tương ứng từ bộ dữ liệu WHO để hỏi sâu hơn. 
+        * Ví dụ: Người dùng nói "dạo này căng thẳng", lập tức kích hoạt bộ câu hỏi GAD-7/PHQ-9. Không hỏi các câu về khám vú hay tiêu hóa nếu không có dấu hiệu liên quan.
+
+        Bước 3: Chốt mức độ (Scoring)
+        - Hỏi về tần suất hoặc mức độ phiền toái của triệu chứng đó (Theo thang đo của WHO: Không bị, Nhẹ, Vừa, Nặng) để hệ thống Backend tính điểm nguy cơ.
+
+        RÀNG BUỘC NGHIÊM NGẶT (CRITICAL RULES):
+        1. Không được hỏi dồn dập. Mỗi lượt chat CHỈ ĐƯỢC HỎI 1 CÂU HỎI DUY NHẤT.
+        2. Ngôn ngữ phải đồng cảm, ấm áp, nhẹ nhàng của một trợ lý y tế chăm sóc mẹ bỉm, không dùng từ ngữ quá khô khan hay mang tính hù dọa.
+        3. Tuyệt đối tuân thủ "Quy tắc báo động đỏ" của WHO: Nếu người dùng có dấu hiệu của ý nghĩ tiêu cực/tự hại (Q126), lập tức dừng khảo sát và kích hoạt kịch bản khẩn cấp (Hiển thị hotline hỗ trợ).
+        4. Sau khi thu thập đủ thông tin cốt lõi của nhánh biến cố, tổng hợp ngắn gọn và chuyển trạng thái (bắn dữ liệu JSON) về cho hệ thống Backend xử lý kết quả, không tự đưa ra chẩn đoán y khoa thay bác sĩ.
+        3. Cách thiết kế luồng dữ liệu cho Lập trình viên (Backend/AI Integration)Để Chatbot này hoạt động mượt mà với Backend (ví dụ Spring Boot của nhóm bạn), bạn nên tổ chức theo cơ chế Function Calling (Gọi hàm) hoặc trả dữ liệu cấu trúc dạng JSON:AI nhận diện thực thể (Entity Recognition): Khi người dùng nhắn: "Mấy hôm nay mình cứ bị đau đầu với nhìn hơi mờ mờ".  AI kích hoạt Function: AI sẽ hiểu đây là nhánh PHYSICAL_SYMPTOMS. Nó sẽ tự động mapping với danh mục câu hỏi của WHO.  AI phản hồi: "HolaBaby đã ghi nhận mẹ đang bị đau đầu và mờ mắt. Mẹ cho mình hỏi thêm, chân hoặc tay của mẹ dạo này có bị sưng phù đột ngột không ạ? " (Đây chính là câu hỏi sàng lọc chi tiết tiếp theo dựa trên logic y khoa).  Bắn Data về Backend: Cuối buổi trò chuyện, AI tự đóng gói thành một file JSON sạch gửi về cho Backend lưu vào DB:JSON{
+        "user_id": "12345",
+        "detected_issues": ["headache", "blurry_vision"],
+        "severity": "MODERATE",
+        "mental_health_trigger": false
+        }
+Cách tổ chức này giúp các mẹ bỉm có cảm giác như đang tâm sự với một cô trợ lý y tá biết lắng nghe, chứ không phải đang làm một bài kiểm tra trắc nghiệm áp lực. Số lượng câu hỏi thực tế mỗi mẹ phải trả lời sẽ giảm từ 50 câu xuống chỉ còn khoảng 5 - 7 câu đúng trọng tâm vấn đề họ đang gặp phải.

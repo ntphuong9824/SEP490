@@ -1,0 +1,665 @@
+=== ANC (Antenatal Care - Thai kỳ) ===
+
+--- MEDICAL SECTION 1: OBSTETRIC & CLINICAL HISTORY ---
+
+Pregnancy Status
+A-1 Are you currently pregnant with more than one baby? _______No  _______Yes  □ Don't know
+A-2 What is your estimated date of delivery (EDD)? (day/month/year) (dd/mm/yyyy) ____________  □ Don't know
+A-3 Since you became pregnant, have you continued having sex? _______ No ________Yes
+
+Sexual Health Assessment
+Q16 Since you became pregnant, are you satisfied with your sex life? _______ No ________Yes
+Q17 Since you became pregnant, the problem(s) with your sex life is: (Please select all the choices that apply)
+1) Problem with little or no interest in sex ______
+2) Problem with decreased genital sensation (feeling) _______
+3) Problem with decreased vaginal lubrication (dryness) ______
+4) Problem reaching orgasm ______
+5) Problem with pain during sex _______
+6) Other (please specify): _______________
+Q18 If more than one option is chosen for Q17, then please ask the patient "Which problem is the most bothersome?" and circle the corresponding answer.
+
+Substance Use Assessment
+Q19 During this pregnancy, have you used any of the following substances: tobacco products, alcoholic beverages, cannabis, inhalants for non-medical use?
+_______No _______Yes
+
+Q20 During this pregnancy, have you used any substances: sedatives or sleeping pills, hallucinogens, opioids, and/or any drugs by injection, etc., for non-medical use?
+_______No (& No on Q19, Please skip to Q25)
+_______Yes
+
+If she answers yes to Q19 or Q20 please ask the remaining questions:
+Q21 During this pregnancy, have you failed to do what was normally expected of you because of your consumption of any of the abovementioned substances?
+_______No _______Yes
+
+Q22 During this pregnancy, has your use of any of the aforementioned substances led to health, social, legal, or financial problems?
+_______No _______Yes
+
+Q23 During this pregnancy, has a friend or relative or anyone else ever expressed concern about your use of any substance? _______No _______Yes
+
+Q24 During this pregnancy, have you ever tried to cut down on using any substance, but failed?  _______No _______Yes
+
+---
+
+--- MEDICAL SECTION 2: SYMPTOMS & FUNCTIONAL ASSESSMENT ---
+
+Functional Assessment (WHODAS)
+In the past 30 days, how much difficulty did you have in:
+Q30 Standing for long periods such as 30 minutes? 1 2 3 4 5 (None/Mild/Moderate/Severe/Extreme)
+Q31 Taking care of your household responsibilities? 1 2 3 4 5
+Q32 Learning a new task, for example, learning how to get to a new place? 1 2 3 4 5
+Q33 How much of a problem did you have joining in community activities? 1 2 3 4 5
+Q34 How much have you been emotionally affected by your health problems? 1 2 3 4 5
+Q35 Concentrating on doing something for ten minutes? 1 2 3 4 5
+Q36 Walking a long distance such as a kilometre? 1 2 3 4 5
+Q37 Washing your whole body? 1 2 3 4 5
+Q38 Getting dressed? 1 2 3 4 5
+Q39 Dealing with people you do not know? 1 2 3 4 5
+Q40 Maintaining a friendship? 1 2 3 4 5
+Q41 Your day-to-day at work/school? 1 2 3 4 5
+Q42 Overall, in the past 30 days, how many days were these difficulties present? Record number of days__
+Q43 In the past 30 days, for how many days were you totally unable to carry out your usual activities? Record number of days__
+Q44 In the past 30 days, for how many days did you cut back or reduce your usual activities? Record number of days__
+Q45 In the past 30 days, how would you rate your overall health? 1-Very Good, 2-Good, 3-Neither, 4-Poor, 5-Very poor
+
+General Symptoms (Last 2 weeks)
+□ chills □ nausea □ fever
+□ headache □ light-headedness
+□ stiff neck □ muscle spasms □ tremor
+□ sweating profusely/night sweats, unrelated to heat
+□ chest pain □ decreased exercise tolerance □ palpitations
+□ blurry vision/flashing lights/floaters/visual disturbance
+□ red, inflamed or bleeding gums □ cough □ difficulty breathing
+□ breathing faster than usual
+□ vomiting □ vomiting with blood □ abdominal discomfort or pain
+□ changes in appetite or eating habits
+□ pain during urination (dysuria) □ abnormal urination □ changes in bowel habits
+□ rectal pressure/pain
+□ skin rash or lesion □ itching (pruritus)
+□ breast tenderness or redness □ breast lump (mass) or swelling
+□ joint pain (arthralgia/arthritis) □ tenderness in leg or calf □ sudden swelling in legs
+□ back pain
+□ vaginal bleeding (after sex) □ painful intercourse (dyspareunia) □ pelvic pain
+□ vaginal discharge (abnormal in color and/or smell) □ spotting or light vaginal bleeding
+
+Additional Symptoms (Last 2 weeks - EVER)
+□ urinating blood □ hemorrhoids/piles
+□ night blindness (difficulty seeing in the dark) □ loss of teeth
+□ unintentional weight loss □ swollen hands
+□ gained too much weight (excessive weight gain: >1kg per week) □ seizure/fit
+□ stroke
+
+Current Medical Conditions
+Since you became pregnant, have you been told you have anything wrong/any medical condition?  _______No (Skip to mental health)  _______Yes
+If yes, please specify: ___________________________________________________________________________
+
+Do you have any other medical conditions or problems you would like to report? _______No  _______Yes
+If yes, please specify: ___________________________________________________________________________
+
+---
+
+--- MEDICAL SECTION 3: MENTAL HEALTH ASSESSMENT ---
+
+Anxiety Assessment (GAD-7) - Last 2 weeks
+Over the last 2 weeks, how often have you been bothered by the following problems?
+Response scale: 0-Not at all, 1-Several days, 2-More than half the days, 3-Nearly every day
+
+Q111 Feeling nervous, anxious or on edge 0 1 2 3
+Q112 Not being able to stop or control worrying 0 1 2 3
+Q113 Worrying too much about different things 0 1 2 3
+Q114 Trouble relaxing 0 1 2 3
+Q115 Being so restless that it is hard to sit still 0 1 2 3
+Q116 Becoming easily annoyed or irritable 0 1 2 3
+Q117 Feeling afraid as if something awful might happen 0 1 2 3
+
+Depression Assessment (PHQ-9) - Last 2 weeks
+Over the past 2 weeks, how often have you been bothered by any of the following problems?
+
+Q118 Little interest or pleasure in doing things 0 1 2 3
+Q119 Feeling down, depressed or hopeless 0 1 2 3
+
+If she scores greater than 0 to Q118 or Q119, please ask the remaining questions:
+Q120 Trouble falling asleep, staying asleep or sleeping too much 0 1 2 3
+Q121 Feeling tired or having little energy 0 1 2 3
+Q122 Poor appetite or overeating 0 1 2 3
+Q123 Feeling bad about yourself or that you're a failure 0 1 2 3
+Q124 Trouble concentrating on things, such as reading the newspaper or watching television 0 1 2 3
+Q125 Moving or speaking so slowly that other people could have noticed. Or being so fidgety or restless 0 1 2 3
+Q126 Thoughts that you would be better off dead or of hurting yourself in some way 0 1 2 3
+
+Scoring: If total score on Q111-Q117 ≥10 OR total score on Q118-Q126 ≥10 OR positive on Q126 → refer for mental health support
+
+---
+
+--- MEDICAL SECTION 4: SIGNS/PHYSICAL EXAM ---
+
+General Vital Signs
+Q127 Body weight today: ______ kg
+Q128 Height: ______ cm
+Q129 Body temperature: ______ °C
+Q129a Where on the body was the temperature taken? □ oral □ axillary □ other (please specify):__________
+Q130 Pulse rate: ____/min
+Q131 Respiratory rate: ____/min
+Q132 Resting Systolic BP ______ mmHg
+Q133 Resting Diastolic BP ______ mmHg
+
+Pre-existing Medical Conditions
+Q134 Does the woman present with any pre-existing conditions? _______No  _______Yes
+If yes, please specify:
+□ diabetes □ gestational diabetes
+□ hypertension □ gestational hypertension
+□ other (please specify): ______________________________________________________________________
+
+Current Medications
+Is the woman currently on any medications? _______No  _______Yes
+If yes, please specify:
+□ other (please specify): ______________________________________________________________________
+
+Skin & Body Assessment
+Q143 When present, please mark the following diagram with the letters:
+- R for rash(es)
+- L for lesion(s)
+- B for bruises
+Once finished, please take a picture of the diagram with the tablet.
+
+Edema Assessment
+Q154 Does she present with any of the following? (choose all that apply)
+□ pitting ankle oedema □ pitting lower back oedema
+□ oedema of the hands and feet □ leg swelling
+□ calf tenderness □ none
+□ other (please specify): __________________________
+
+Obstetric Examination (MUST be completed)
+A-2 Please check symphysis-fundal height _______ cm
+A-3 Please check the fetal heart rate _____/min
+A-4 What is the presentation of the fetus? □ Cephalic □ Breech □ Transverse □ >1 fetus
+
+Breast Examination (Triggered if symptoms reported)
+Q155 Does she present with cracked nipple(s)? _______No  _______Yes
+Q156 Does she present with engorged breast(s)? _______No _______Yes
+Q157 Does she present with localized breast tenderness? _______No  _______Yes
+Q158 Does she present with breast abscess(es)? _______No  _______Yes
+Q159 Does she present with palpable breast lump(s)? _______No  _______Yes
+
+Abdominal Examination (Triggered if symptoms reported)
+Q160 Does she present with abdominal tenderness? _______No  _______Yes
+Q161 Does she present with abdominal masses? _______No  _______Yes
+Q162 Does she have a C-section scar? _______No  _______Yes
+
+Pelvic Examination (Triggered if symptoms or suspicion of infection)
+Q164 Does she present with any types of FGM? (please check one)
+□ None
+□ Type 1: Partial or total removal of the clitoris and/or the prepuce
+□ Type 2: Partial or total removal of the clitoris and the labia minora
+□ Type 3: Narrowing of the vaginal orifice with creation of a covering seal
+□ Type 4: All other harmful procedures to the female genitalia
+
+Vulva, Vagina & Perineum
+Q165 Does she present with any of the following in the vulva? (Please check all that apply)
+□ leakage of urine □ excoriation
+□ labial swelling □ none
+□ other (please specify): _______________
+
+Q166 Does she present with any of the following in the vagina? (Please check all that apply)
+□ lesion(s) □ defects
+□ other (please specify): _____________________ □ none
+
+Q167 Does she present with any of the following in the perineum? (Please check all that apply)
+□ excoriation □ tear
+□ swelling □ none
+□ other (please specify): __________________
+
+A-5 Are there signs of premature membrane rupture? _______No  _______Yes
+
+Q168 Does she present with any abnormal vaginal discharge? _______No (Skip to Q172) _______Yes
+Q169 If yes, please explain colour: _____________________________________________________________________
+
+---
+
+--- MEDICAL SECTION 5: LABORATORY INVESTIGATIONS & TESTS ---
+
+Routine Tests
+Q172 Hemoglobin (hemocue)
+_______ No  _______Yes
+_______ Yes, but results not available
+If yes, please write in the results: ______ Hb (g/dL)
+
+A-8 Syphilis (VDRL)
+_______ No  _______Yes
+_______ Yes, but results not available
+If yes, please mark one of the results: ____ Reactive _____ Non-reactive _____ Don't know
+
+Q173 Urine protein (dipstick)
+_______No  _______Yes
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+Q173 Urine nitrite (dipstick)
+_______No  _______Yes
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+Q174 Urine leucocytes (dipstick)
+_______No  _______Yes
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+A-9 Ultrasound (obstetric only - where available)
+_______No  _______Yes
+If yes, please write in the results: _________________________________
+
+Q175 Blood (RBC)
+_______No  _______Yes
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+Q176 Gestational diabetes screening
+_______No  _______Yes
+If yes, please write which test:
+________ O'Sullivan test (50g of glucose)
+________ 75g OGTT
+Please write in results: ________ mMol/L
+
+Q177 Urine glucose
+_______ No  _______Yes
+_______ Yes, but results not available
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+Q175 HIV
+_______ No  _______Yes
+_______ Yes, but results not available
+If yes, please mark one of the results: ____ Negative _____ Positive _____ Inconclusive
+
+Q176 Malaria (RDT or smear)
+_______ No  _______Yes
+_______ Yes, but results not available
+If yes, please mark one of the results: ____ Negative _____ Positive _____ Inconclusive
+
+Q177 Liver function test
+_______No  _______Yes
+If yes, please write in the results: ________ Elevated ________ Normal _____ Inconclusive
+
+Selective Tests
+Q178 Glucometer (random blood sugar)
+_______ No  _______Yes
+_______ Yes, but results not available
+If yes, please write in the results: _________ mMol/L
+
+Q179 Sickle cell disease
+_______ No  _______Yes
+_______ Yes, but results not available
+If yes, please write in the results: _________ disease present  _________ disease absent
+
+Q180 Sickle cell trait
+_______ No  _______Yes
+_______ Yes, but results not available
+If yes, please write in the results: _________ trait present  _________ trait absent
+
+---
+
+--- MEDICAL SECTION 6: DIAGNOSIS & TREATMENT ---
+
+Medications Prescribed
+Q191 Did you or the nurse midwife prescribe/refer the woman to buy any medication today?
+_______No  _______Yes
+
+Q192 If yes, please specify the medications(s): ________________________________________________________________
+
+Medical Diagnosis
+Q191 Did you or the nurse midwife diagnose the patient with any condition(s) today?
+_______No  _______Yes
+
+Q192 If yes, please specify the condition(s): __________________________________________________________________
+
+Clinical Notes
+Q193 Do you or the nurse midwife have any other comments/notes on the patient?
+_______No  _______Yes
+
+Q194 If yes, please specify: _________________________________________________________________________________
+
+===
+
+=== PPC (Postpartum Care - Hậu sản) ===
+
+--- MEDICAL SECTION 1: POSTPARTUM CLINICAL HISTORY ---
+
+Delivery Information
+P-1 How far along in the pregnancy were you when you delivered?
+□ More than one month before it was due (<37 wks)
+□ After the due date (> 42 wks)
+□ When it was due (37-42 wks)
+□ Don't know
+
+Baby Health Status
+P-2 How is your baby?
+□ Good health, has had a medical check-up
+□ Good health, has NOT had a medical check-up
+□ Not healthy, has had a medical check-up (Please ask question P-3)
+□ Not healthy, has NOT had a medical check-up
+□ Don't know
+
+P-3 What was the baby diagnosed with during the medical check-up? □:__________________________
+
+Delivery Method
+P-4 Was the delivery by Caesarean section? _______ No ________Yes
+
+Breastfeeding Status
+P-5 (For live births and still living children only) Are you still breastfeeding the baby/babies? _______ No ________Yes
+P-6 Did you ever breastfeed this baby/babies? _______No  _______Yes
+
+Menstrual Status
+P-7 Since delivery, when did your most recent menstrual period start? (mm/yyyy) _______________
+□ estimated □ sure □ none
+
+Sexual Health Assessment
+P-8 Have you had sexual intercourse since delivery? _______No (skip to risk factors)  _______Yes
+P-9 How many weeks after delivery did you resume sexual intercourse with your partner(s)? _______________
+
+Satisfaction with Sex Life
+Q16 Since delivery, have you been satisfied with your sex life? _______ No ________Yes
+
+Sexual Problems
+Q17 Since delivery, the problem(s) with your sex life is: (Please select all the choices that apply)
+1) Problem with little or no interest in sex ______
+2) Problem with decreased genital sensation (feeling) _______
+3) Problem with decreased vaginal lubrication (dryness) ______
+4) Problem reaching orgasm ______
+5) Problem with pain during sex _______
+6) Other (please specify): _______________
+
+Q18 If more than one option is chosen for Q17, then please ask "Which problem is most bothersome?"
+
+Substance Use Assessment
+Q19 Since delivery, have you used any of the following substances: tobacco products, alcoholic beverages, cannabis, inhalants for non-medical use?
+_______No _______Yes
+
+Q20 Since delivery, have you used any substances: sedatives or sleeping pills, hallucinogens, opioids, and/or any drugs by injection, etc.?
+_______No (& No on Q19, Please skip to risk factors)  _______Yes
+
+If she answers yes to Q19 or Q20 please ask the remaining questions:
+Q21 Since delivery, have you failed to do what was normally expected of you because of substance use?
+_______No _______Yes
+
+Q22 Since delivery, has your use of substances led to health, social, legal, or financial problems?
+_______No _______Yes
+
+Q23 Since delivery, has a friend or relative or anyone else expressed concern about your use of substance?
+_______No _______Yes
+
+Q24 Since delivery, have you ever tried to cut down on using any substance, but failed?
+_______No _______Yes
+
+---
+
+--- MEDICAL SECTION 2: POSTPARTUM SYMPTOMS & FUNCTIONAL ASSESSMENT ---
+
+Functional Assessment (WHODAS)
+In the past 30 days, how much difficulty did you have in:
+Q30 Standing for long periods such as 30 minutes? 1 2 3 4 5
+Q31 Taking care of your household responsibilities? 1 2 3 4 5
+Q32 Learning a new task? 1 2 3 4 5
+Q33 Joining in community activities? 1 2 3 4 5
+Q34 Emotionally affected by your health problems? 1 2 3 4 5
+Q35 Concentrating on doing something for ten minutes? 1 2 3 4 5
+Q36 Walking a long distance? 1 2 3 4 5
+Q37 Washing your whole body? 1 2 3 4 5
+Q38 Getting dressed? 1 2 3 4 5
+Q39 Dealing with people you do not know? 1 2 3 4 5
+Q40 Maintaining a friendship? 1 2 3 4 5
+Q41 Your day-to-day work/school? 1 2 3 4 5
+Q42 Overall, in the past 30 days, how many days were these difficulties present? Record number of days_________
+Q43 Total unable to carry out activities? Record number of days_________
+Q44 Days with reduced activities? Record number of days_________
+Q45 Overall health rating? 1-Very Good, 2-Good, 3-Neither, 4-Poor, 5-Very poor
+
+General Symptoms (Last 2 weeks)
+□ chills □ nausea □ fever
+□ headache □ light-headedness
+□ stiff neck □ muscle spasms □ tremor
+□ sweating profusely/night sweats
+□ chest pain □ decreased exercise tolerance or fatigue □ palpitations
+□ blurry vision/flashing lights/floaters
+□ red/inflamed or bleeding gums □ cough □ difficulty breathing
+□ breathing faster than usual
+□ vomiting □ vomiting with blood □ abdominal discomfort or pain
+□ changes in appetite or eating habits
+□ pain during urination (dysuria) □ abnormal urination □ changes in bowel habits
+□ rectal pressure/pain
+□ skin rash or lesion □ itching (pruritus)
+□ breast tenderness or redness □ breast lump (mass) or swelling
+□ joint pain (arthralgia/arthritis) □ tenderness in leg or calf □ sudden swelling in legs
+□ back pain
+□ vaginal bleeding (after sex) □ painful intercourse (dyspareunia) □ pelvic pain
+□ vaginal discharge (abnormal in color and/or smell) □ vaginal bleeding (unprovoked & more than regular period)
+
+Postpartum-Specific Symptoms (Last 2 weeks)
+P-10 Do you have a bulge or pressure in your vagina?
+Response: □ no bother □ slightly bothered □ bothered □ very bothered □ very much bothered
+_______ No ________Yes
+
+P-11 Do you have problems urinating (leakage, urgency, frequency, unable to empty bladder)?
+Response: □ no bother □ slightly bothered □ bothered □ very bothered □ very much bothered
+_______ No ________Yes
+
+P-12 Do you have problems moving bowels or leaking stool or flatulence (gas)?
+Response: □ no bother □ slightly bothered □ bothered □ very bothered □ very much bothered
+_______ No ________Yes
+
+Additional Postpartum Symptoms (Last 2 weeks - EVER)
+Q91 Urinating blood _______ No ________Yes
+Q92 Hemorrhoids/piles _______ No ________Yes
+Q93 Night blindness (difficulty seeing in the dark) _______ No ________Yes
+Q94 Loss of teeth _______ No ________Yes
+Q95 Unintentional weight loss _______ No ________Yes
+Q96 Gained too much weight (excessive >1kg per week) _______ No ________Yes
+
+Additional Symptoms Since Delivery
+Q97 Swollen hands _______ No ________Yes
+Q98 Stroke _______ No ________Yes
+Q99 Seizure/fit _______ No ________Yes
+P-13 Constant leakage of urine or stool from vagina during day and night _______ No ________Yes
+
+Medical Conditions
+Q105 Since delivery, were you told you have anything wrong/medical condition? _____No (Skip)  _____Yes
+Q106 If yes, please specify: ___________________________________________________________________________
+
+Q109 Do you have any other medical conditions or problems you would like to report? _____No  _____Yes
+Q110 If yes, please specify: ___________________________________________________________________________
+
+---
+
+--- MEDICAL SECTION 3: POSTPARTUM MENTAL HEALTH ASSESSMENT ---
+
+Anxiety Assessment (GAD-7)
+Over the last 2 weeks, how often have you been bothered by the following problems?
+0-Not at all, 1-Several days, 2-More than half the days, 3-Nearly every day
+
+Q111 Feeling nervous, anxious or on edge 0 1 2 3
+Q112 Not being able to stop or control worrying 0 1 2 3
+Q113 Worrying too much about different things 0 1 2 3
+Q114 Trouble relaxing 0 1 2 3
+Q115 Being so restless that it is hard to sit still 0 1 2 3
+Q116 Becoming easily annoyed or irritable 0 1 2 3
+Q117 Feeling afraid as if something awful might happen 0 1 2 3
+
+Depression Assessment (PHQ-9)
+Over the past 2 weeks, how often have you been bothered by problems?
+
+Q118 Little interest or pleasure in doing things 0 1 2 3
+Q119 Feeling down, depressed or hopeless 0 1 2 3
+
+If she scores greater than 0 to Q118 or Q119, please ask the remaining questions:
+Q120 Trouble falling asleep, staying asleep or sleeping too much 0 1 2 3
+Q121 Feeling tired or having little energy 0 1 2 3
+Q122 Poor appetite or overeating 0 1 2 3
+Q123 Feeling bad about yourself or that you're a failure 0 1 2 3
+Q124 Trouble concentrating on things (reading, watching TV) 0 1 2 3
+Q125 Moving or speaking so slowly or being so fidgety/restless 0 1 2 3
+Q126 Thoughts that you would be better off dead or of hurting yourself 0 1 2 3
+
+Scoring: If total score on Q111-Q117 ≥10 OR total score on Q118-Q126 ≥10 OR positive on Q126 → refer for mental health support
+
+---
+
+--- MEDICAL SECTION 4: POSTPARTUM SIGNS/PHYSICAL EXAM ---
+
+General Vital Signs
+Q127 Body weight today: ______ kg
+Q128 Height: ______ cm
+Q129 Body temperature (oral or axillary): ______ °C
+Q129a Where on the body was the temperature taken? □ oral □ axillary □ other (please specify):__________
+Q130 Pulse rate: ____/min
+Q131 Respiratory rate: ____/min
+Q132 Resting Systolic BP ______ mmHg
+Q133 Resting Diastolic BP ______ mmHg
+
+Pre-existing Medical Conditions
+Q134 Does the woman present with any pre-existing conditions? _______No  _______Yes
+If yes, please specify:
+□ diabetes □ gestational diabetes
+□ hypertension □ gestational hypertension
+□ STI
+□ other (please specify): _________________________________________________________
+
+Current Medications
+Is the woman currently on any medications? _______Yes  _______No
+If yes, please specify:
+□ antibiotics □ hypertensive medications
+□ antifungals (non-vaginal) □ ARVs
+□ antifungals (vaginal)
+□ other (please specify): __________________________________________________________
+
+Skin & Body Assessment
+Q143 Mark diagram with letters: R-rash, L-lesion, B-bruises, SH-self-harm, DV-domestic violence
+
+Edema Assessment
+Q154 Does she present with any of the following? (choose all that apply)
+□ pitting ankle oedema □ pitting lower back oedema
+□ oedema of the hands and feet □ leg swelling
+□ calf tenderness □ none
+□ other (please specify): __________________________
+
+Postpartum-Specific Findings
+P-14 Are there any signs of infection on the C-section or hysterectomy scar? _______No  _______Yes
+
+Contraception Status
+P-16 Is the patient currently using contraception? _______No  _______Yes
+P-17 If yes, please specify which method: ________________________________________________________________
+P-18 Has the patient accepted any contraceptive method TODAY? _______No  _______Yes
+P-19 If yes, please specify which method: ________________________________________________________________
+
+Breast Examination
+Q155 Does she present with cracked nipple(s)? _______No  _______Yes
+Q156 Does she present with engorged breast(s)? _______No _______Yes (due to breastfeeding) _______Yes (other reasons)
+Q157 Does she present with localized breast tenderness? _______No  _______Yes
+Q158 Does she present with breast abscess(es)? _______No  _______Yes
+Q159 Does she present with palpable breast lump(s)? _______No  _______Yes
+
+Abdominal Examination
+Q160 Does she present with abdominal tenderness? _______No  _______Yes
+Q161 Does she present with palpable abdominal masses? _______No  _______Yes
+
+Pelvic Examination
+Q164 Does she present with any types of FGM? (please check one)
+□ None
+□ Type 1: Partial or total removal of the clitoris and/or the prepuce
+□ Type 2: Partial or total removal of the clitoris and the labia minora
+□ Type 3: Narrowing of the vaginal orifice with creation of a covering seal
+□ Type 4: All other harmful procedures to the female genitalia
+
+Vulva, Vagina & Perineum
+Q165 Does she present with any of the following in the vulva? (Please check all)
+□ leakage of urine □ excoriation
+□ labial swelling □ none
+□ other (please specify): _________________
+
+Q166 Does she present with any of the following in the vagina? (Please check all)
+□ lesion(s) □ defects
+□ other (please specify): _____________________ □ none
+
+Q167 Does she present with any of the following in the perineum? (Please check all)
+□ excoriation □ tear
+□ swelling □ broken down/infected episiotomy
+□ other (please specify): __________________ □ none
+
+Q168 Does she present with any abnormal vaginal discharge? _______No  _______Yes
+Q169 If yes, please explain colour: _____________________________________________________________________
+
+Pelvic Floor Assessment
+P-20 Please perform a VIA __________ Completed __________ Not completed
+P-21 If VIA not performed, please explain why not? ___________________________________________________
+P-22 If completed, what were the results? ______________________________________________________________
+P-15 Which category best describes her pelvic floor?
+□ presenting uterus above hymenal tags
+□ presenting uterus below hymenal tags
+□ presenting uterus at hymenal tags
+□ presenting uterus complete eversion
+
+---
+
+--- MEDICAL SECTION 5: LABORATORY INVESTIGATIONS & TESTS ---
+
+Routine Tests
+Q172 Hemoglobin (hemocue)
+_______ No  _______Yes _______ Yes, but results not available
+If yes, please write in the results: _________ Hb
+
+Q173 Urine nitrite (dipstick)
+_______No  _______Yes
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+Q174 Urine leucocytes (dipstick)
+_______No  _______Yes
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+Q175 HIV
+_______ No  _______Yes _______ Yes, but results not available
+If yes, please mark one of the results: ____ Negative _____ Positive _____ Inconclusive
+
+Q176 Malaria (RDT or smear)
+_______ No  _______Yes _______ Yes, but results not available
+If yes, please mark one of the results: ____ Negative _____ Positive _____ Inconclusive
+
+Q177 Urine glucose
+_______ No  _______Yes _______ Yes, but results not available
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+Q178 Urine protein (dipstick)
+_______No  _______Yes
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+Q179 Blood (RBC)
+_______No  _______Yes
+If yes, please write in the results: ________ +  ________ ++  ________ +++  _______ None
+
+Selective Tests
+Q178 Glucometer (random blood sugar)
+_______ No  _______Yes _______ Yes, but results not available
+If yes, please write in the results: _________ mMol/L
+
+P-23 VIA
+_______ No  _______Yes _______ Yes, but results not available
+If yes, please write in the results: _________
+
+---
+
+--- MEDICAL SECTION 6: DIAGNOSIS & TREATMENT ---
+
+Medications Prescribed
+Q183 Did you or the nurse midwife prescribe/refer the woman to buy any medication today?
+_______No  _______Yes
+
+Q184 If yes, please specify the medications(s): ________________________________________________________________
+
+Medical Diagnosis
+Q191 Did you or the nurse midwife diagnose the patient with any condition(s) today?
+_______No  _______Yes
+
+Q192 If yes, please specify the condition(s): __________________________________________________________________
+
+Clinical Notes
+Q193 Do you or the nurse midwife have any other comments/notes on the patient?
+_______No  _______Yes
+
+Q194 If yes, please specify: _________________________________________________________________________________
+
+---
+
+END OF MEDICAL QUESTIONNAIRE (ANC & PPC - Clinical Sections Only)
+All demographic, personal history, and non-medical administrative questions have been removed.
+Focus: Medical symptoms, physical examination, mental health assessment, and laboratory investigations.
+

@@ -1,0 +1,30 @@
+# Build outputs
+Developments/backend/target/
+Developments/frontend/dist/
+out/
+
+# IDE / OS files
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+.DS_Store
+
+# Local assistant/project config
+.claude/
+CLAUDE.md
+
+# Logs / temp / scratch
+scratch/
+*.log
+
+# Temporary extracted documents
+temp_uc/
+Document/02_Requirements/unpacked_intro/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Frontend dependencies
+Developments/frontend/node_modules/
